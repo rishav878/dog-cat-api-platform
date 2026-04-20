@@ -1,0 +1,5 @@
+streamlit==1.56.0
+requests==2.32.2
+pydantic==2.0.0
+pandas==2.2.2
+plotly==5.22.0
